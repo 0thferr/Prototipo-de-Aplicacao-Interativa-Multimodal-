@@ -11,7 +11,7 @@ No PowerShell, na raiz do repositório:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-Copy-Item .env.example .env
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
 Abra o `.env` localmente e preencha `GROQ_API_KEY`. Preserve a configuração existente caso o arquivo já exista. Em seguida:
@@ -20,7 +20,7 @@ Abra o `.env` localmente e preencha `GROQ_API_KEY`. Preserve a configuração ex
 .\.venv\Scripts\python.exe app/conferidor.py
 ```
 
-No macOS/Linux, use os mesmos comandos com `.venv/bin/python` e `cp .env.example .env`. Abra o endereço informado pelo Gradio, normalmente `http://127.0.0.1:7860`. Selecione um cupom fictício, confirme que o arquivo está livre de dados pessoais ou sigilosos e clique em **Conferir cupom**. O aplicativo aceita PNG, JPG, WEBP e PDF de uma página, até 10 MB.
+No macOS/Linux, use os mesmos comandos com `.venv/bin/python` e crie o `.env` com `cp .env.example .env` se ele ainda não existir. Abra o endereço informado pelo Gradio, normalmente `http://127.0.0.1:7860`. Selecione um cupom fictício, confirme que o arquivo está livre de dados pessoais ou sigilosos e clique em **Conferir cupom**. O aplicativo aceita PNG, JPG, WEBP e PDF de uma página, até 10 MB.
 
 ## Como funciona
 
@@ -52,6 +52,6 @@ Para verificar o preparo e as regras locais sem usar a API, execute `python aval
 
 ## Privacidade e créditos
 
-Envie somente documentos públicos sem dados pessoais, sintéticos ou adequadamente anonimizados. O provedor recebe a imagem preparada e os prompts. O log de uso registra métricas e rótulos, sem armazenar o conteúdo do cupom. O arquivo detalhado da avaliação contém respostas dos casos fictícios e é gerado na pasta ignorada pelo Git.
+Envie somente documentos públicos sem dados pessoais, sintéticos ou adequadamente anonimizados. O provedor recebe a imagem preparada e os prompts. Os arquivos temporários do Gradio são limpos periodicamente enquanto o servidor está ativo. O log de uso registra métricas e rótulos, sem armazenar o conteúdo do cupom. O arquivo detalhado da avaliação contém respostas dos casos fictícios e é gerado na pasta ignorada pelo Git.
 
 O cliente, os componentes de mídia, os esquemas e a estrutura de prompts foram adaptados do projeto multimodal da disciplina Desenvolvimento de Aplicações Interativas com LLMs Multimodais da PUC Minas, ministrada por Maurício Rodrigues da Silva. O modelo principal é o [Qwen 3.8 27B via Groq](https://console.groq.com/docs/model/qwen/qwen3.8-27b). Os cupons versionados foram gerados para este protótipo e são fictícios.

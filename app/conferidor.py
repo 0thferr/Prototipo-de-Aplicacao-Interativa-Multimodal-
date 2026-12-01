@@ -37,7 +37,7 @@ def conferir_arquivo(arquivo, confirmado):
     return decisao, r.vista, r.nota.model_dump(), uso
 
 
-with gr.Blocks(title="Conferidor de cupons fiscais") as demo:
+with gr.Blocks(title="Conferidor de cupons fiscais", analytics_enabled=False, delete_cache=(3600, 3600)) as demo:
     gr.Markdown("# Conferidor de cupons fiscais\n"
                 "Confira o emitente, a data, os itens e a soma de um cupom brasileiro.")
     with gr.Row():

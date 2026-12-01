@@ -191,7 +191,8 @@ def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_toke
                        "e os valores lidos no documento."}]
                 continue
             resp = Resposta(saida, tok_in, tok_out, prov, modelo, latencia, bruto=texto)
-            CACHE[chave_cache] = resp
+            if usar_cache:
+                CACHE[chave_cache] = resp
             return resp
     raise RuntimeError(f"Nenhum provedor respondeu. Último erro: {ultimo_erro}")
 
