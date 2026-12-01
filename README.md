@@ -42,6 +42,8 @@ O script chama o provedor para os dez casos sintéticos com as duas versões do 
 
 Para verificar o preparo e as regras locais sem usar a API, execute `python avaliacao/validar_local.py`. Para continuar uma comparação interrompida sem refazer as tentativas registradas, execute `python avaliacao/comparar.py --retomar`.
 
+O ensaio publicado em [avaliacao/resultados.csv](avaliacao/resultados.csv) registra 17 dos 20 desfechos planejados. Foram 15 respostas do modelo, duas falhas da API e três pares pendentes após o limite de uso da Groq. O acerto completo foi de 0/9 na versão 1 e 1/8 na versão 2, incluindo as falhas no denominador. O teste local confirmou os dez gabaritos.
+
 ## Telas
 
 ![Conferência com leitura parcial e encaminhamento para revisão](docs/tela-conferencia.jpg)

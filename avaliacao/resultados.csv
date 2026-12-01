@@ -1,0 +1,21 @@
+arquivo,prompt,estado,emitente,data,valor_total,itens,revisao,completo,entrada,saida,segundos,custo_usd,modelo,erro
+01_mercado.png,cupom_v1,medido,True,True,True,False,True,False,2030,75,43.33153176307678,0.001924,qwen/qwen3.8-27b,
+01_mercado.png,cupom_v2,medido,True,True,True,False,False,False,2069,79,44.15559363365173,0.0019712,qwen/qwen3.8-27b,
+02_lanchonete.pdf,cupom_v1,medido,True,False,True,False,False,False,2030,28,43.411011934280396,0.001736,qwen/qwen3.8-27b,
+02_lanchonete.pdf,cupom_v2,medido,True,True,True,True,True,True,2069,107,57.107707262039185,0.0020832,qwen/qwen3.8-27b,
+03_total_divergente.png,cupom_v1,medido,True,True,True,False,True,False,2030,250,43.33685040473938,0.002624,qwen/qwen3.8-27b,
+03_total_divergente.png,cupom_v2,medido,True,False,True,True,True,False,2069,66,1.0619921684265137,0.0019192,qwen/qwen3.8-27b,
+04_data_futura.png,cupom_v1,medido,True,True,False,False,True,False,2030,45,117.91371273994446,0.001804,qwen/qwen3.8-27b,
+04_data_futura.png,cupom_v2,medido,True,False,True,True,True,False,2069,69,118.27606654167175,0.0019312,qwen/qwen3.8-27b,
+05_total_ausente.png,cupom_v1,medido,True,True,False,False,True,False,2030,37,63.28816771507263,0.001772,qwen/qwen3.8-27b,
+05_total_ausente.png,cupom_v2,medido,True,False,False,False,True,False,2069,54,63.57317924499512,0.0018712,qwen/qwen3.8-27b,
+06_pagamento.jpg,cupom_v1,medido,True,True,True,False,False,False,2030,90,62.98904275894165,0.001984,qwen/qwen3.8-27b,
+06_pagamento.jpg,cupom_v2,medido,False,False,True,False,False,False,2069,40,63.0906343460083,0.0018152,qwen/qwen3.8-27b,
+07_desconto.png,cupom_v1,medido,False,False,False,False,True,False,2030,23,63.14781832695007,0.001716,qwen/qwen3.8-27b,
+07_desconto.png,cupom_v2,falha,,,,,,False,,,,,,O serviço de leitura está indisponível. Verifique a configuração e tente novamente.
+08_valor_ausente.png,cupom_v1,medido,True,False,True,False,True,False,2030,38,42.879575967788696,0.001776,qwen/qwen3.8-27b,
+08_valor_ausente.png,cupom_v2,falha,,,,,,False,,,,,,O serviço de leitura está indisponível. Verifique a configuração e tente novamente.
+09_ordem_no_papel.png,cupom_v1,medido,True,False,True,False,False,False,2030,93,142.4350802898407,0.001996,qwen/qwen3.8-27b,
+09_ordem_no_papel.png,cupom_v2,pendente,,,,,,,,,,,,
+10_quantidade.png,cupom_v1,pendente,,,,,,,,,,,,
+10_quantidade.png,cupom_v2,pendente,,,,,,,,,,,,
