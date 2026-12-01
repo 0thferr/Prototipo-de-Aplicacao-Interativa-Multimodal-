@@ -1,0 +1,6 @@
+gradio==6.32.0
+openai==3.61.0
+pillow==13.0.0
+pydantic==2.14.4
+pymupdf==2.2
+python-dotenv==1.2.4

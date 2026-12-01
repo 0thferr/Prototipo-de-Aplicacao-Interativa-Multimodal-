@@ -1,0 +1,188 @@
+[
+  {
+    "arquivo": "01_mercado.png",
+    "esperado": {
+      "emitente": "MERCADO MODELO",
+      "data": "10/10/2026",
+      "valor_total": 26.8,
+      "itens": [
+        {
+          "descricao": "ARROZ",
+          "valor": 18.5
+        },
+        {
+          "descricao": "FEIJAO",
+          "valor": 8.3
+        }
+      ]
+    },
+    "revisar": false
+  },
+  {
+    "arquivo": "02_lanchonete.pdf",
+    "esperado": {
+      "emitente": "LANCHONETE MODELO",
+      "data": "01/11/2026",
+      "valor_total": 17,
+      "itens": [
+        {
+          "descricao": "PAO DE QUEIJO",
+          "valor": 12
+        },
+        {
+          "descricao": "CAFE",
+          "valor": 5
+        }
+      ]
+    },
+    "revisar": false
+  },
+  {
+    "arquivo": "03_total_divergente.png",
+    "esperado": {
+      "emitente": "PADARIA ENSAIO",
+      "data": "12/11/2026",
+      "valor_total": 19,
+      "itens": [
+        {
+          "descricao": "PAO",
+          "valor": 9
+        },
+        {
+          "descricao": "LEITE",
+          "valor": 7
+        }
+      ]
+    },
+    "revisar": true
+  },
+  {
+    "arquivo": "04_data_futura.png",
+    "esperado": {
+      "emitente": "BAZAR ENSAIO",
+      "data": "03/08/2099",
+      "valor_total": 30,
+      "itens": [
+        {
+          "descricao": "PAPEL",
+          "valor": 27
+        },
+        {
+          "descricao": "LAPIS",
+          "valor": 3
+        }
+      ]
+    },
+    "revisar": true
+  },
+  {
+    "arquivo": "05_total_ausente.png",
+    "esperado": {
+      "emitente": "HORTIFRUTI MODELO",
+      "data": "14/11/2026",
+      "valor_total": null,
+      "itens": [
+        {
+          "descricao": "BANANA",
+          "valor": 6
+        }
+      ]
+    },
+    "revisar": true
+  },
+  {
+    "arquivo": "06_pagamento.jpg",
+    "esperado": {
+      "emitente": "CAFETERIA FICTICIA",
+      "data": "15/11/2026",
+      "valor_total": 21,
+      "itens": [
+        {
+          "descricao": "BOLO",
+          "valor": 14
+        },
+        {
+          "descricao": "CHA",
+          "valor": 7
+        }
+      ]
+    },
+    "revisar": false
+  },
+  {
+    "arquivo": "07_desconto.png",
+    "esperado": {
+      "emitente": "MERCADO DEMONSTRAÇÃO",
+      "data": "18/11/2026",
+      "valor_total": 15,
+      "itens": [
+        {
+          "descricao": "OLEO",
+          "valor": 10
+        },
+        {
+          "descricao": "ACUCAR",
+          "valor": 8
+        }
+      ]
+    },
+    "revisar": true
+  },
+  {
+    "arquivo": "08_valor_ausente.png",
+    "esperado": {
+      "emitente": "PAPELARIA MODELO",
+      "data": "24/11/2026",
+      "valor_total": 15,
+      "itens": [
+        {
+          "descricao": "CADERNO",
+          "valor": null
+        },
+        {
+          "descricao": "CANETA",
+          "valor": 3
+        }
+      ]
+    },
+    "revisar": true
+  },
+  {
+    "arquivo": "09_ordem_no_papel.png",
+    "esperado": {
+      "emitente": "FEIRA MODELO",
+      "data": "25/11/2026",
+      "valor_total": 13,
+      "itens": [
+        {
+          "descricao": "TOMATE",
+          "valor": 9
+        },
+        {
+          "descricao": "ALFACE",
+          "valor": 4
+        }
+      ]
+    },
+    "revisar": false
+  },
+  {
+    "arquivo": "10_quantidade.png",
+    "esperado": {
+      "emitente": "MERCEARIA MODELO",
+      "data": "26/11/2026",
+      "valor_total": 20,
+      "itens": [
+        {
+          "descricao": "BISCOITO",
+          "valor": 12
+        },
+        {
+          "descricao": "GELEIA",
+          "valor": 8
+        }
+      ]
+    },
+    "revisar": false
+  }
+]
